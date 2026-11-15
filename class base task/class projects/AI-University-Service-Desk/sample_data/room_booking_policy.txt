@@ -1,0 +1,872 @@
+Meridian Learning University (MLU)
+ROOM AND LABORATORY BOOKING HANDBOOK
+Fictional Training Edition, Version 1.0 (effective 01 January 2026)
+
+IMPORTANT DATASET NOTICE
+All content in these files is FICTIONAL and written solely for a LangChain + Astra DB RAG classroom exercise. It does not describe a real university and must not be presented as authoritative policy for any real institution. Dates, names, fees, hours, office names, and student examples are synthetic. Do not collect or upload real student personal information while testing.
+
+DATASET DESIGN
+This plain-text manual contains explicitly numbered PAGE sections separated by a form-feed character. The PAGE labels provide stable training-page references for retrieval and citations; actual printed pagination depends on font and layout. Each topic has an A section (rules and process) and B section (cases and FAQ). Section references are stable; use them in model answers when useful.
+
+GLOBAL DEFINITIONS
+- Working day: Monday through Friday, excluding officially announced university closures.
+- Calendar day: includes weekends and public holidays.
+- Official record: a saved result in the authorized university application, not a model guess.
+- Ticket status: OPEN, IN_PROGRESS, WAITING_FOR_STUDENT, RESOLVED, or CLOSED.
+- Routine helpdesk target: acknowledge in 1 working day, resolve in 5 working days.
+- High-priority helpdesk target: acknowledge in 1 working day, resolve in 2 working days.
+- Safety risk: direct immediate hazards to campus security or local emergency services; the chatbot is not emergency dispatch.
+
+
+DOCUMENT-SPECIFIC SCOPE
+Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+TABLE OF CONTENTS
+01. RB-001: Who may reserve a university room  [pages 01–02]
+02. RB-002: Bookable hours and unavailable days  [pages 03–04]
+03. RB-003: Advance window and booking cutoff  [pages 05–06]
+04. RB-004: Allowed duration and slot boundaries  [pages 07–08]
+05. RB-005: Fair use and active-booking cap  [pages 09–10]
+06. RB-006: Overlap prevention and concurrency  [pages 11–12]
+07. RB-007: Cancellation deadline and changed plans  [pages 13–14]
+08. RB-008: No-show rules and access suspension  [pages 15–16]
+09. RB-009: Permitted activities and room condition  [pages 17–18]
+10. RB-010: Accessibility, maintenance and admin overrides  [pages 19–20]
+
+==============================================================================
+PAGE 01 OF 20  |  SECTION RB-001-A  |  RULES AND PROCESS
+TOPIC: Who may reserve a university room
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-001
+
+POLICY AT A GLANCE
+Currently enrolled students may request eligible study and project rooms for academic activity using their own university accounts. Restricted laboratories and staff rooms require explicit departmental authorization.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about who may reserve a university room. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Sign in as the requester. Record the result of this step before moving forward.
+  2. choose a permitted room category. Record the result of this step before moving forward.
+  3. state the academic purpose. Record the result of this step before moving forward.
+  4. submit a booking request and retain confirmation. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Student ID, room ID, purpose, authorization if restricted. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+An active login is necessary but not sufficient to reserve restricted locations; permissions must be checked by the scheduling backend. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A project group reserves a collaboration room for a capstone meeting under a valid student account.
+- Example of incorrect handling: A student requests a staff research laboratory without faculty authorization.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-001-A
+
+
+
+PAGE 02 OF 20  |  SECTION RB-001-B  |  CASEBOOK AND FAQ
+TOPIC: Who may reserve a university room
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-001
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A project group reserves a collaboration room for a capstone meeting under a valid student account. A responsible assistant should identify this as a request related to "Who may reserve a university room" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student requests a staff research laboratory without faculty authorization. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about who may reserve a university room." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Outdated availability: verify the current record or ask for missing information instead of guessing.
+- Overlapping reservations: distinguish a genuine recorded event from a report about that event.
+- Invalid start times: preserve the exact source and timestamps when resolving discrepancies.
+- Unapproved restricted-room access: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Currently enrolled students may request eligible study and project rooms for academic activity using their own university accounts. Restricted laboratories and staff rooms require explicit departmental authorization.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep student id, room id, purpose, authorization if restricted where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. An active login is necessary but not sufficient to reserve restricted locations; permissions must be checked by the scheduling backend. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: sign in as the requester; then choose a permitted room category; then state the academic purpose; then submit a booking request and retain confirmation. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-001-B
+
+
+
+PAGE 03 OF 20  |  SECTION RB-002-A  |  RULES AND PROCESS
+TOPIC: Bookable hours and unavailable days
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-002
+
+POLICY AT A GLANCE
+Standard study and project rooms may be reserved Monday to Friday 09:00–19:00 and Saturday 10:00–16:00. No Sunday bookings are offered in this training policy.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about bookable hours and unavailable days. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Choose the date. Record the result of this step before moving forward.
+  2. check the room calendar. Record the result of this step before moving forward.
+  3. confirm the start and end lie inside permitted hours. Record the result of this step before moving forward.
+  4. submit a request for an available slot. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Room ID, date, start/end, schedule exceptions. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Published maintenance blocks and approved university events supersede ordinary availability; special access needs written scheduling approval. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A Saturday booking from 11:00 to 12:30 is within the standard hours.
+- Example of incorrect handling: A student tries to reserve a room for Sunday afternoon through a direct API call.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-002-A
+
+
+
+PAGE 04 OF 20  |  SECTION RB-002-B  |  CASEBOOK AND FAQ
+TOPIC: Bookable hours and unavailable days
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-002
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A Saturday booking from 11:00 to 12:30 is within the standard hours. A responsible assistant should identify this as a request related to "Bookable hours and unavailable days" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student tries to reserve a room for Sunday afternoon through a direct API call. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about bookable hours and unavailable days." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Overlapping reservations: verify the current record or ask for missing information instead of guessing.
+- Invalid start times: distinguish a genuine recorded event from a report about that event.
+- Unapproved restricted-room access: preserve the exact source and timestamps when resolving discrepancies.
+- Outdated availability: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Standard study and project rooms may be reserved Monday to Friday 09:00–19:00 and Saturday 10:00–16:00. No Sunday bookings are offered in this training policy.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep room id, date, start/end, schedule exceptions where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Published maintenance blocks and approved university events supersede ordinary availability; special access needs written scheduling approval. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: choose the date; then check the room calendar; then confirm the start and end lie inside permitted hours; then submit a request for an available slot. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-002-B
+
+
+
+PAGE 05 OF 20  |  SECTION RB-003-A  |  RULES AND PROCESS
+TOPIC: Advance window and booking cutoff
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-003
+
+POLICY AT A GLANCE
+A booking can be requested no more than 7 calendar days before the start and no less than 60 minutes before the requested start time.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about advance window and booking cutoff. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Choose a slot in the coming seven days. Record the result of this step before moving forward.
+  2. check the current campus-local time. Record the result of this step before moving forward.
+  3. verify a minimum one-hour lead. Record the result of this step before moving forward.
+  4. submit the request. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Request timestamp, proposed start, eligibility check. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+A staff-controlled block reservation for a course may use a separate scheduling process; students cannot claim that exception through the public chatbot. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student requests tomorrow’s 14:00 slot at 10:00 today.
+- Example of incorrect handling: A student requests an empty room beginning in ten minutes and assumes it must be accepted.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-003-A
+
+
+
+PAGE 06 OF 20  |  SECTION RB-003-B  |  CASEBOOK AND FAQ
+TOPIC: Advance window and booking cutoff
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-003
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student requests tomorrow’s 14:00 slot at 10:00 today. A responsible assistant should identify this as a request related to "Advance window and booking cutoff" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student requests an empty room beginning in ten minutes and assumes it must be accepted. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about advance window and booking cutoff." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Invalid start times: verify the current record or ask for missing information instead of guessing.
+- Unapproved restricted-room access: distinguish a genuine recorded event from a report about that event.
+- Outdated availability: preserve the exact source and timestamps when resolving discrepancies.
+- Overlapping reservations: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A booking can be requested no more than 7 calendar days before the start and no less than 60 minutes before the requested start time.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep request timestamp, proposed start, eligibility check where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. A staff-controlled block reservation for a course may use a separate scheduling process; students cannot claim that exception through the public chatbot. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: choose a slot in the coming seven days; then check the current campus-local time; then verify a minimum one-hour lead; then submit the request. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-003-B
+
+
+
+PAGE 07 OF 20  |  SECTION RB-004-A  |  RULES AND PROCESS
+TOPIC: Allowed duration and slot boundaries
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-004
+
+POLICY AT A GLANCE
+Bookable sessions must start and end on 30-minute boundaries and last between 30 and 120 minutes. Requests that cross the operating-hours boundary must be rejected.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about allowed duration and slot boundaries. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Select a start aligned to :00 or :30. Record the result of this step before moving forward.
+  2. choose a duration from 30 to 120 minutes. Record the result of this step before moving forward.
+  3. review the resulting end time. Record the result of this step before moving forward.
+  4. submit only a valid time interval. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Slot start, slot end, time-zone normalization. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+A request of 121 minutes cannot be rounded silently; the system should ask the user to choose a valid interval. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student reserves Room P201 from 10:00 to 11:30.
+- Example of incorrect handling: A student requests 10:10 to 12:40 for a study room.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-004-A
+
+
+
+PAGE 08 OF 20  |  SECTION RB-004-B  |  CASEBOOK AND FAQ
+TOPIC: Allowed duration and slot boundaries
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-004
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student reserves Room P201 from 10:00 to 11:30. A responsible assistant should identify this as a request related to "Allowed duration and slot boundaries" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student requests 10:10 to 12:40 for a study room. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about allowed duration and slot boundaries." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Unapproved restricted-room access: verify the current record or ask for missing information instead of guessing.
+- Outdated availability: distinguish a genuine recorded event from a report about that event.
+- Overlapping reservations: preserve the exact source and timestamps when resolving discrepancies.
+- Invalid start times: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Bookable sessions must start and end on 30-minute boundaries and last between 30 and 120 minutes. Requests that cross the operating-hours boundary must be rejected.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep slot start, slot end, time-zone normalization where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. A request of 121 minutes cannot be rounded silently; the system should ask the user to choose a valid interval. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: select a start aligned to :00 or :30; then choose a duration from 30 to 120 minutes; then review the resulting end time; then submit only a valid time interval. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-004-B
+
+
+
+PAGE 09 OF 20  |  SECTION RB-005-A  |  RULES AND PROCESS
+TOPIC: Fair use and active-booking cap
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-005
+
+POLICY AT A GLANCE
+A student may hold at most 2 active future room bookings at one time. The cap is enforced on the confirmed booking records rather than the count of messages or pending searches.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about fair use and active-booking cap. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Check the student’s upcoming confirmed reservations. Record the result of this step before moving forward.
+  2. cancel an unneeded booking first if at the limit. Record the result of this step before moving forward.
+  3. request another free slot after the cap allows it. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Student ID, active future bookings, override log. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+An administrator may override a cap only with a recorded reason; the AI assistant should not create extra bookings through repeated tool calls. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student with one future reservation books another valid slot.
+- Example of incorrect handling: A student with two active future bookings creates a third through an alternate browser tab.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-005-A
+
+
+
+PAGE 10 OF 20  |  SECTION RB-005-B  |  CASEBOOK AND FAQ
+TOPIC: Fair use and active-booking cap
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-005
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student with one future reservation books another valid slot. A responsible assistant should identify this as a request related to "Fair use and active-booking cap" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student with two active future bookings creates a third through an alternate browser tab. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about fair use and active-booking cap." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Outdated availability: verify the current record or ask for missing information instead of guessing.
+- Overlapping reservations: distinguish a genuine recorded event from a report about that event.
+- Invalid start times: preserve the exact source and timestamps when resolving discrepancies.
+- Unapproved restricted-room access: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A student may hold at most 2 active future room bookings at one time. The cap is enforced on the confirmed booking records rather than the count of messages or pending searches.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep student id, active future bookings, override log where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. An administrator may override a cap only with a recorded reason; the AI assistant should not create extra bookings through repeated tool calls. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: check the student’s upcoming confirmed reservations; then cancel an unneeded booking first if at the limit; then request another free slot after the cap allows it. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-005-B
+
+
+
+PAGE 11 OF 20  |  SECTION RB-006-A  |  RULES AND PROCESS
+TOPIC: Overlap prevention and concurrency
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-006
+
+POLICY AT A GLANCE
+Two confirmed bookings for the same room must not overlap in time. The backend must perform the conflict check and insert atomically to prevent double booking when two requests arrive together.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about overlap prevention and concurrency. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Check currently confirmed room intervals. Record the result of this step before moving forward.
+  2. validate requested start/end. Record the result of this step before moving forward.
+  3. perform one transaction or locking strategy. Record the result of this step before moving forward.
+  4. confirm the booking only after the database commits. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Room ID, start/end, transaction result, booking ID. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+An LLM claiming that a room is free is not a substitute for a database conflict check immediately before the write. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: One student books Room P201 14:00–15:00; another user’s overlapping 14:30–15:30 request is rejected.
+- Example of incorrect handling: Two simultaneous requests both check availability and both save the same room slot.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-006-A
+
+
+
+PAGE 12 OF 20  |  SECTION RB-006-B  |  CASEBOOK AND FAQ
+TOPIC: Overlap prevention and concurrency
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-006
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+One student books Room P201 14:00–15:00; another user’s overlapping 14:30–15:30 request is rejected. A responsible assistant should identify this as a request related to "Overlap prevention and concurrency" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+Two simultaneous requests both check availability and both save the same room slot. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about overlap prevention and concurrency." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Overlapping reservations: verify the current record or ask for missing information instead of guessing.
+- Invalid start times: distinguish a genuine recorded event from a report about that event.
+- Unapproved restricted-room access: preserve the exact source and timestamps when resolving discrepancies.
+- Outdated availability: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Two confirmed bookings for the same room must not overlap in time. The backend must perform the conflict check and insert atomically to prevent double booking when two requests arrive together.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep room id, start/end, transaction result, booking id where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. An LLM claiming that a room is free is not a substitute for a database conflict check immediately before the write. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: check currently confirmed room intervals; then validate requested start/end; then perform one transaction or locking strategy; then confirm the booking only after the database commits. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-006-B
+
+
+
+PAGE 13 OF 20  |  SECTION RB-007-A  |  RULES AND PROCESS
+TOPIC: Cancellation deadline and changed plans
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-007
+
+POLICY AT A GLANCE
+A standard room booking can be cancelled by the requester until 60 minutes before the scheduled start. Later cancellation requires a scheduling-desk review rather than automatic removal.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about cancellation deadline and changed plans. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Open the confirmed reservation. Record the result of this step before moving forward.
+  2. verify the start time. Record the result of this step before moving forward.
+  3. cancel through the booking screen or authorized chatbot tool. Record the result of this step before moving forward.
+  4. check for a cancellation confirmation. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Booking ID, requester, cancellation time, status log. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Deleting a chat message does not cancel a booking; only a persisted booking status change counts. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student cancels a 15:00 room booking at 12:00 and receives a cancellation ID.
+- Example of incorrect handling: A student sends “cancel it” at 14:40 and the system silently deletes a 15:00 booking.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-007-A
+
+
+
+PAGE 14 OF 20  |  SECTION RB-007-B  |  CASEBOOK AND FAQ
+TOPIC: Cancellation deadline and changed plans
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-007
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student cancels a 15:00 room booking at 12:00 and receives a cancellation ID. A responsible assistant should identify this as a request related to "Cancellation deadline and changed plans" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student sends “cancel it” at 14:40 and the system silently deletes a 15:00 booking. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about cancellation deadline and changed plans." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Invalid start times: verify the current record or ask for missing information instead of guessing.
+- Unapproved restricted-room access: distinguish a genuine recorded event from a report about that event.
+- Outdated availability: preserve the exact source and timestamps when resolving discrepancies.
+- Overlapping reservations: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A standard room booking can be cancelled by the requester until 60 minutes before the scheduled start. Later cancellation requires a scheduling-desk review rather than automatic removal.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep booking id, requester, cancellation time, status log where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Deleting a chat message does not cancel a booking; only a persisted booking status change counts. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: open the confirmed reservation; then verify the start time; then cancel through the booking screen or authorized chatbot tool; then check for a cancellation confirmation. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-007-B
+
+
+
+PAGE 15 OF 20  |  SECTION RB-008-A  |  RULES AND PROCESS
+TOPIC: No-show rules and access suspension
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-008
+
+POLICY AT A GLANCE
+A reserved room may be released when the booking group has not arrived within 15 minutes of its start. Two confirmed no-shows within a rolling 30-day period lead to a 14-day booking pause after administrative confirmation.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about no-show rules and access suspension. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Arrive on time and check in where required. Record the result of this step before moving forward.
+  2. notify scheduling about unexpected delay. Record the result of this step before moving forward.
+  3. review any no-show notice. Record the result of this step before moving forward.
+  4. request correction if check-in evidence was missed. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Booking ID, check-in, no-show determination, pause dates. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+An AI agent cannot impose or lift an account pause without an authorized administrative record. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A group arrives 20 minutes late and staff record a confirmed no-show after checking the room.
+- Example of incorrect handling: A group loses booking rights automatically from one unverified absent-person report.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-008-A
+
+
+
+PAGE 16 OF 20  |  SECTION RB-008-B  |  CASEBOOK AND FAQ
+TOPIC: No-show rules and access suspension
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-008
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A group arrives 20 minutes late and staff record a confirmed no-show after checking the room. A responsible assistant should identify this as a request related to "No-show rules and access suspension" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A group loses booking rights automatically from one unverified absent-person report. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about no-show rules and access suspension." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Unapproved restricted-room access: verify the current record or ask for missing information instead of guessing.
+- Outdated availability: distinguish a genuine recorded event from a report about that event.
+- Overlapping reservations: preserve the exact source and timestamps when resolving discrepancies.
+- Invalid start times: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A reserved room may be released when the booking group has not arrived within 15 minutes of its start. Two confirmed no-shows within a rolling 30-day period lead to a 14-day booking pause after administrative confirmation.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep booking id, check-in, no-show determination, pause dates where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. An AI agent cannot impose or lift an account pause without an authorized administrative record. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: arrive on time and check in where required; then notify scheduling about unexpected delay; then review any no-show notice; then request correction if check-in evidence was missed. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-008-B
+
+
+
+PAGE 17 OF 20  |  SECTION RB-009-A  |  RULES AND PROCESS
+TOPIC: Permitted activities and room condition
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-009
+
+POLICY AT A GLANCE
+Booked rooms are intended for academic meetings, quiet study and approved project work. Food preparation, unsafe experiments, commercial events and damage to furnishings are prohibited without separate approval.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about permitted activities and room condition. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. State the booking purpose. Record the result of this step before moving forward.
+  2. follow posted occupancy and safety signs. Record the result of this step before moving forward.
+  3. leave the room in usable condition. Record the result of this step before moving forward.
+  4. report damaged equipment immediately. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Booking purpose, posted occupancy, incident record. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Official events, restricted equipment or public performances may require Campus Events Office approval in addition to a room booking. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A group uses a collaboration room for a project presentation rehearsal and cleans up afterward.
+- Example of incorrect handling: A student treats an ordinary study-room reservation as approval for a public ticketed event.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-009-A
+
+
+
+PAGE 18 OF 20  |  SECTION RB-009-B  |  CASEBOOK AND FAQ
+TOPIC: Permitted activities and room condition
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-009
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A group uses a collaboration room for a project presentation rehearsal and cleans up afterward. A responsible assistant should identify this as a request related to "Permitted activities and room condition" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student treats an ordinary study-room reservation as approval for a public ticketed event. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about permitted activities and room condition." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Outdated availability: verify the current record or ask for missing information instead of guessing.
+- Overlapping reservations: distinguish a genuine recorded event from a report about that event.
+- Invalid start times: preserve the exact source and timestamps when resolving discrepancies.
+- Unapproved restricted-room access: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Booked rooms are intended for academic meetings, quiet study and approved project work. Food preparation, unsafe experiments, commercial events and damage to furnishings are prohibited without separate approval.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep booking purpose, posted occupancy, incident record where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Official events, restricted equipment or public performances may require Campus Events Office approval in addition to a room booking. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: state the booking purpose; then follow posted occupancy and safety signs; then leave the room in usable condition; then report damaged equipment immediately. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-009-B
+
+
+
+PAGE 19 OF 20  |  SECTION RB-010-A  |  RULES AND PROCESS
+TOPIC: Accessibility, maintenance and admin overrides
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-010
+
+POLICY AT A GLANCE
+The scheduling desk can block rooms for maintenance, support accessible-room requests and authorize exceptions when justified. Each exception must record the approving administrator, rationale and affected slot.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about accessibility, maintenance and admin overrides. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Calendar displays may be slightly out of date. Only a server-side validation and a successfully committed booking establish a reservation. Student session identifiers cannot replace authorization checks when the system exposes real user records.
+
+STEP-BY-STEP PROCESS
+  1. Check accessible-room information. Record the result of this step before moving forward.
+  2. request help when a standard slot is unsuitable. Record the result of this step before moving forward.
+  3. preserve written approval of exceptions. Record the result of this step before moving forward.
+  4. notify confirmed users if a maintenance closure displaces them. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Campus Scheduling Desk. A complete and reviewable request should provide: Room ID, exception rationale, authorizer, notification log. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+The AI assistant may suggest alternatives but must not override restrictions, delete other users’ bookings or grant access without server-side checks. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student with an accessibility requirement is moved to an available step-free room with staff approval.
+- Example of incorrect handling: A chatbot bypasses a maintenance block because the user says the room looks empty.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Booking questions about general eligibility can be answered from this document. Actual availability and confirmation require fresh database checks with valid date/time input, authorization, and conflict protection. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION RB-010-A
+
+
+
+PAGE 20 OF 20  |  SECTION RB-010-B  |  CASEBOOK AND FAQ
+TOPIC: Accessibility, maintenance and admin overrides
+OWNER: Campus Scheduling Desk
+REFERENCE: RB-010
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student with an accessibility requirement is moved to an available step-free room with staff approval. A responsible assistant should identify this as a request related to "Accessibility, maintenance and admin overrides" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A chatbot bypasses a maintenance block because the user says the room looks empty. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Campus Scheduling Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about accessibility, maintenance and admin overrides." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Campus Scheduling Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Overlapping reservations: verify the current record or ask for missing information instead of guessing.
+- Invalid start times: distinguish a genuine recorded event from a report about that event.
+- Unapproved restricted-room access: preserve the exact source and timestamps when resolving discrepancies.
+- Outdated availability: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. The scheduling desk can block rooms for maintenance, support accessible-room requests and authorize exceptions when justified. Each exception must record the approving administrator, rationale and affected slot.
+
+Q2. Who is responsible?
+A2. Campus Scheduling Desk is the service owner. The student should keep room id, exception rationale, authorizer, notification log where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. The AI assistant may suggest alternatives but must not override restrictions, delete other users’ bookings or grant access without server-side checks. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: check accessible-room information; then request help when a standard slot is unsuitable; then preserve written approval of exceptions; then notify confirmed users if a maintenance closure displaces them. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Does the user satisfy the time and eligibility rules?
+- Which system confirms the room is really available?
+- What evidence shows a booking succeeded?
+- Who may authorize a nonstandard exception?
+
+END OF SECTION RB-010-B

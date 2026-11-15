@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate AI | Personal Study Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <div>
+                    <h2>StudyMate</h2>
+                    <span>AI Learning Assistant</span>
+                </div>
+            </div>
+
+            <button id="new-chat" class="new-chat-btn">
+                <span>＋</span> New Conversation
+            </button>
+
+            <div class="sidebar-section">
+                <p class="section-label">WORKSPACE</p>
+
+                <div class="nav-item active">
+                    <span>◈</span> AI Tutor
+                </div>
+
+                <div class="nav-item">
+                    <span>◷</span> Chat History
+                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">S</div>
+                    <div>
+                        <strong>Student</strong>
+                        <small>Personal Learning Space</small>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h3>AI Tutor</h3>
+                    <span class="online-status">
+                        <span class="status-dot"></span>
+                        AI Tutor Online
+                    </span>
+                </div>
+
+                <div class="topbar-label">
+                    Powered by AI
+                </div>
+            </header>
+
+
+            <!-- Chat Area -->
+            <section id="chat-box" class="chat-area">
+
+                <div id="welcome-screen" class="welcome-screen">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <p class="eyebrow">
+                        YOUR PERSONAL LEARNING COMPANION
+                    </p>
+
+                    <h1>
+                        Learn something<br>
+                        <span>amazing today.</span>
+                    </h1>
+
+                    <p class="welcome-description">
+                        Explore new concepts, test your knowledge,
+                        and make learning easier with your AI study partner.
+                    </p>
+
+                    <div class="feature-grid">
+
+                        <div class="feature-card">
+                            <span class="feature-icon">01</span>
+                            <h3>Learn & Explore</h3>
+                            <p>Understand difficult concepts with simple explanations.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <span class="feature-icon">02</span>
+                            <h3>Test Your Knowledge</h3>
+                            <p>Generate quizzes and evaluate your understanding.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <span class="feature-icon">03</span>
+                            <h3>Study Smarter</h3>
+                            <p>Get examples and helpful study guidance.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="welcome-message">
+                        <span>✦</span>
+                        Hello! Welcome to StudyMate. What would you like to learn today?
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Loading -->
+            <div id="loading" hidden>
+                StudyMate is thinking...
+            </div>
+
+
+            <!-- Message Input -->
+            <footer class="input-area">
+
+                <form id="chat-form">
+
+                    <input
+                        type="text"
+                        id="message-input"
+                        placeholder="Ask anything about your studies..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="send-button">
+                        Send
+                        <span>➤</span>
+                    </button>
+
+                </form>
+
+                <p class="input-note">
+                    StudyMate AI can make mistakes. Verify important information.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

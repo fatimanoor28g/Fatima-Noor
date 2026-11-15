@@ -1,0 +1,76 @@
+{
+  "model": "RNN",
+  "sequence_length": 5,
+  "total_word_occurrences": 5000,
+  "total_sentences": 500,
+  "vocabulary_size": 69,
+  "train_examples": 2000,
+  "validation_examples": 250,
+  "test_examples": 250,
+  "best_epoch": 26,
+  "best_validation_loss": 0.494279,
+  "test_loss": 0.526616,
+  "test_accuracy_percent": 82.0,
+  "sample_predictions": [
+    {
+      "input": "teachers improve training examples through",
+      "actual": "daily",
+      "predicted": "group",
+      "correct": false
+    },
+    {
+      "input": "improve training examples through daily",
+      "actual": "practice",
+      "predicted": "practice",
+      "correct": true
+    },
+    {
+      "input": "training examples through daily practice",
+      "actual": "and",
+      "predicted": "and",
+      "correct": true
+    },
+    {
+      "input": "examples through daily practice and",
+      "actual": "careful",
+      "predicted": "careful",
+      "correct": true
+    },
+    {
+      "input": "through daily practice and careful",
+      "actual": "reading",
+      "predicted": "reading",
+      "correct": true
+    },
+    {
+      "input": "networks learn data patterns through",
+      "actual": "group",
+      "predicted": "regular",
+      "correct": false
+    },
+    {
+      "input": "learn data patterns through group",
+      "actual": "projects",
+      "predicted": "projects",
+      "correct": true
+    },
+    {
+      "input": "data patterns through group projects",
+      "actual": "and",
+      "predicted": "and",
+      "correct": true
+    },
+    {
+      "input": "patterns through group projects and",
+      "actual": "shared",
+      "predicted": "shared",
+      "correct": true
+    },
+    {
+      "input": "through group projects and shared",
+      "actual": "discussion",
+      "predicted": "discussion",
+      "correct": true
+    }
+  ]
+}

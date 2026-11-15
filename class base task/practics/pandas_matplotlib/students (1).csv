@@ -1,0 +1,9 @@
+Student,Age,City,Study_Hours,Attendance,Score,Passed
+'Ali',20,'Lahore',2.0,70,58,'Yes'
+'Sara',21,'Karachi',4.0,90,82,'Yes'
+'Ahmed',20,'Lahore',3.5,85,76,'Yes'
+'Ayesha',22,'Islamabad',5.0,95,91,'Yes'
+'Usman',21,'Karachi',1.5,60,49,'No'
+'Hina',20,'Lahore',3.0,80,72,'Yes'
+'Bilal',22,'Islamabad',4.5,92,88,'Yes'
+'Noor',21,'Karachi',4.0,88,84,'Yes'

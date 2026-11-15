@@ -1,0 +1,25 @@
+CNN Training Results
+
+cat1.jpg     Actual: Cat  Probability: 0.9966 Predicted: Cat  Correct: True
+cat2.jpg     Actual: Cat  Probability: 0.9977 Predicted: Cat  Correct: True
+cat3.jpg     Actual: Cat  Probability: 0.9976 Predicted: Cat  Correct: True
+cat4.jpg     Actual: Cat  Probability: 0.9959 Predicted: Cat  Correct: True
+cat5.jpg     Actual: Cat  Probability: 0.9927 Predicted: Cat  Correct: True
+dog1.jpg     Actual: Dog  Probability: 0.0094 Predicted: Dog  Correct: True
+dog2.jpg     Actual: Dog  Probability: 0.0022 Predicted: Dog  Correct: True
+dog3.jpg     Actual: Dog  Probability: 0.0031 Predicted: Dog  Correct: True
+dog4.jpg     Actual: Dog  Probability: 0.0022 Predicted: Dog  Correct: True
+dog5.jpg     Actual: Dog  Probability: 0.0020 Predicted: Dog  Correct: True
+
+Final Average Loss: 0.003851
+Training Accuracy: 100.00%
+
+Updated Filter 1:
+[[-0.9945923   0.05085773  1.08923463]
+ [-1.01341743  0.04235555  1.09457933]
+ [-1.00343953  0.04263044  1.08754564]]
+
+Updated Filter 2:
+[[-0.97931409 -0.98839376 -0.97740808]
+ [ 0.06012219  0.06457473  0.05858467]
+ [ 1.10610451  1.1183144   1.11016482]]

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <h2>University Service Desk</h2>
+        <div>
+            <span id="studentName">Student</span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="welcome-section">
+            <h1>Welcome, <span id="welcomeName">Student</span></h1>
+            <p>Your AI-powered university support assistant.</p>
+        </section>
+
+        <section class="stats-container">
+            <div class="stat-card">
+                <h3>Total Complaints</h3>
+                <p id="totalComplaints">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Bookings</h3>
+                <p id="totalBookings">0</p>
+            </div>
+        </section>
+
+        <section class="chat-section">
+            <div class="chat-header">
+                <h2>AI University Assistant</h2>
+                <span id="connectionStatus">Connecting...</span>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="bot-message">
+                    Hello! How can I help you today?
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-input-area">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Ask about university facilities, complaints or room bookings..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="sendBtn">Send</button>
+            </form>
+        </section>
+
+        <section class="history-section">
+            <h2>My Conversations</h2>
+            <div id="conversationList"></div>
+        </section>
+
+    </main>
+
+    <script src="/static/js/student.js"></script>
+</body>
+</html>

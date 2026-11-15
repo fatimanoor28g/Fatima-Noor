@@ -1,0 +1,5 @@
+ fastapi
+ uvicorn
+ jinja2
+ groq>=0.33.0
+ python-dotenv>=1.0,<2.0

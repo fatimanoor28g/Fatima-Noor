@@ -1,0 +1,873 @@
+Meridian Learning University (MLU)
+LIBRARY REGULATIONS AND RESOURCE GUIDE
+Fictional Training Edition, Version 1.0 (effective 01 January 2026)
+
+IMPORTANT DATASET NOTICE
+All content in these files is FICTIONAL and written solely for a LangChain + Astra DB RAG classroom exercise. It does not describe a real university and must not be presented as authoritative policy for any real institution. Dates, names, fees, hours, office names, and student examples are synthetic. Do not collect or upload real student personal information while testing.
+
+DATASET DESIGN
+This plain-text manual contains explicitly numbered PAGE sections separated by a form-feed character. The PAGE labels provide stable training-page references for retrieval and citations; actual printed pagination depends on font and layout. Each topic has an A section (rules and process) and B section (cases and FAQ). Section references are stable; use them in model answers when useful.
+
+GLOBAL DEFINITIONS
+- Working day: Monday through Friday, excluding officially announced university closures.
+- Calendar day: includes weekends and public holidays.
+- Official record: a saved result in the authorized university application, not a model guess.
+- Ticket status: OPEN, IN_PROGRESS, WAITING_FOR_STUDENT, RESOLVED, or CLOSED.
+- Routine helpdesk target: acknowledge in 1 working day, resolve in 5 working days.
+- High-priority helpdesk target: acknowledge in 1 working day, resolve in 2 working days.
+- Safety risk: direct immediate hazards to campus security or local emergency services; the chatbot is not emergency dispatch.
+
+
+DOCUMENT-SPECIFIC SCOPE
+Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+TABLE OF CONTENTS
+01. LR-001: Library opening hours and access  [pages 01–02]
+02. LR-002: Borrowing limits and standard loan period  [pages 03–04]
+03. LR-003: Overdue fines and fine caps  [pages 05–06]
+04. LR-004: Renewals and eligibility  [pages 07–08]
+05. LR-005: Reservations, holds and collection window  [pages 09–10]
+06. LR-006: Lost and damaged items  [pages 11–12]
+07. LR-007: Silent study areas and shared etiquette  [pages 13–14]
+08. LR-008: Library laptops and equipment loans  [pages 15–16]
+09. LR-009: Digital collections and licensed access  [pages 17–18]
+10. LR-010: Library service issues and clearance  [pages 19–20]
+
+==============================================================================
+PAGE 01 OF 20  |  SECTION LR-001-A  |  RULES AND PROCESS
+TOPIC: Library opening hours and access
+OWNER: Library Services
+REFERENCE: LR-001
+
+POLICY AT A GLANCE
+The main library is open Monday to Friday 08:00–20:00 and Saturday 09:00–17:00; it is closed Sunday. During a formally announced examination week, weekday hours may extend to 22:00. Student ID is needed for controlled-entry areas.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about library opening hours and access. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Check the published daily notice. Record the result of this step before moving forward.
+  2. bring valid student identification. Record the result of this step before moving forward.
+  3. enter only permitted areas. Record the result of this step before moving forward.
+  4. leave study spaces before posted closing time. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Library Services. A complete and reviewable request should provide: Library notice, access ID, visit date. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Public holidays and maintenance closures override ordinary hours only when announced by Library Services; never assume an extension is active without a notice. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student checks the exam-week notice before planning to study at 21:00 on a weekday.
+- Example of incorrect handling: A student assumes the library opens every Sunday because some university offices do.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-001-A
+
+
+
+PAGE 02 OF 20  |  SECTION LR-001-B  |  CASEBOOK AND FAQ
+TOPIC: Library opening hours and access
+OWNER: Library Services
+REFERENCE: LR-001
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student checks the exam-week notice before planning to study at 21:00 on a weekday. A responsible assistant should identify this as a request related to "Library opening hours and access" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student assumes the library opens every Sunday because some university offices do. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Library Services). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about library opening hours and access." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Library Services needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Outdated due dates: verify the current record or ask for missing information instead of guessing.
+- Confusing reference items with circulating books: distinguish a genuine recorded event from a report about that event.
+- Unrecorded returns: preserve the exact source and timestamps when resolving discrepancies.
+- Unconfirmed renewals: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. The main library is open Monday to Friday 08:00–20:00 and Saturday 09:00–17:00; it is closed Sunday. During a formally announced examination week, weekday hours may extend to 22:00. Student ID is needed for controlled-entry areas.
+
+Q2. Who is responsible?
+A2. Library Services is the service owner. The student should keep library notice, access id, visit date where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Public holidays and maintenance closures override ordinary hours only when announced by Library Services; never assume an extension is active without a notice. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: check the published daily notice; then bring valid student identification; then enter only permitted areas; then leave study spaces before posted closing time. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-001-B
+
+
+
+PAGE 03 OF 20  |  SECTION LR-002-A  |  RULES AND PROCESS
+TOPIC: Borrowing limits and standard loan period
+OWNER: Circulation Desk
+REFERENCE: LR-002
+
+POLICY AT A GLANCE
+A currently enrolled student may borrow at most 5 standard circulating books at once. The normal loan is 14 calendar days from checkout; reference-only books and marked short-loan items follow separate circulation labels.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about borrowing limits and standard loan period. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Find the catalog record. Record the result of this step before moving forward.
+  2. confirm item is circulating. Record the result of this step before moving forward.
+  3. borrow at the staffed desk or kiosk. Record the result of this step before moving forward.
+  4. verify the due date on the receipt. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Circulation Desk. A complete and reviewable request should provide: Student account, item barcode, checkout date, due date. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Borrowing privileges may be temporarily restricted for outstanding lost items or account holds; the AI cannot change the circulation ledger. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student with three books borrows two more and receives two dated receipts.
+- Example of incorrect handling: A student attempts to borrow a sixth standard book while already holding five.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-002-A
+
+
+
+PAGE 04 OF 20  |  SECTION LR-002-B  |  CASEBOOK AND FAQ
+TOPIC: Borrowing limits and standard loan period
+OWNER: Circulation Desk
+REFERENCE: LR-002
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student with three books borrows two more and receives two dated receipts. A responsible assistant should identify this as a request related to "Borrowing limits and standard loan period" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student attempts to borrow a sixth standard book while already holding five. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Circulation Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about borrowing limits and standard loan period." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Circulation Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Confusing reference items with circulating books: verify the current record or ask for missing information instead of guessing.
+- Unrecorded returns: distinguish a genuine recorded event from a report about that event.
+- Unconfirmed renewals: preserve the exact source and timestamps when resolving discrepancies.
+- Outdated due dates: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A currently enrolled student may borrow at most 5 standard circulating books at once. The normal loan is 14 calendar days from checkout; reference-only books and marked short-loan items follow separate circulation labels.
+
+Q2. Who is responsible?
+A2. Circulation Desk is the service owner. The student should keep student account, item barcode, checkout date, due date where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Borrowing privileges may be temporarily restricted for outstanding lost items or account holds; the AI cannot change the circulation ledger. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: find the catalog record; then confirm item is circulating; then borrow at the staffed desk or kiosk; then verify the due date on the receipt. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-002-B
+
+
+
+PAGE 05 OF 20  |  SECTION LR-003-A  |  RULES AND PROCESS
+TOPIC: Overdue fines and fine caps
+OWNER: Circulation Desk
+REFERENCE: LR-003
+
+POLICY AT A GLANCE
+Overdue standard circulating books incur PKR 20 per calendar day per item, capped at PKR 300 per item. The daily amount starts after the due date; the cap is applied separately to each overdue item.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about overdue fines and fine caps. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Review due dates. Record the result of this step before moving forward.
+  2. return or renew before the deadline. Record the result of this step before moving forward.
+  3. check the fine ledger after return. Record the result of this step before moving forward.
+  4. request correction only with supporting evidence. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Circulation Desk. A complete and reviewable request should provide: Item barcode, due date, return date, fine calculation. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Fine disputes do not automatically erase charges; staff review documented scanner or catalog errors. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A book ten days overdue has a PKR 200 fine unless a documented correction applies.
+- Example of incorrect handling: A student claims a 30-day overdue book must cost PKR 600 even though the per-item cap is PKR 300.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-003-A
+
+
+
+PAGE 06 OF 20  |  SECTION LR-003-B  |  CASEBOOK AND FAQ
+TOPIC: Overdue fines and fine caps
+OWNER: Circulation Desk
+REFERENCE: LR-003
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A book ten days overdue has a PKR 200 fine unless a documented correction applies. A responsible assistant should identify this as a request related to "Overdue fines and fine caps" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student claims a 30-day overdue book must cost PKR 600 even though the per-item cap is PKR 300. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Circulation Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about overdue fines and fine caps." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Circulation Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Unrecorded returns: verify the current record or ask for missing information instead of guessing.
+- Unconfirmed renewals: distinguish a genuine recorded event from a report about that event.
+- Outdated due dates: preserve the exact source and timestamps when resolving discrepancies.
+- Confusing reference items with circulating books: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Overdue standard circulating books incur PKR 20 per calendar day per item, capped at PKR 300 per item. The daily amount starts after the due date; the cap is applied separately to each overdue item.
+
+Q2. Who is responsible?
+A2. Circulation Desk is the service owner. The student should keep item barcode, due date, return date, fine calculation where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Fine disputes do not automatically erase charges; staff review documented scanner or catalog errors. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: review due dates; then return or renew before the deadline; then check the fine ledger after return; then request correction only with supporting evidence. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-003-B
+
+
+
+PAGE 07 OF 20  |  SECTION LR-004-A  |  RULES AND PROCESS
+TOPIC: Renewals and eligibility
+OWNER: Circulation Desk
+REFERENCE: LR-004
+
+POLICY AT A GLANCE
+An eligible standard book may be renewed once for an additional 7 calendar days, provided no other user has placed a hold and no account restriction prevents it.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about renewals and eligibility. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Open the loans page before the due date. Record the result of this step before moving forward.
+  2. select the eligible book. Record the result of this step before moving forward.
+  3. submit a renewal request. Record the result of this step before moving forward.
+  4. confirm the new due date before relying on it. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Circulation Desk. A complete and reviewable request should provide: Loan ID, hold status, renewal counter, new due date. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+A failed or unconfirmed renewal does not extend the due date. Some short-loan or course-reserve items are nonrenewable. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student renews an unreserved textbook once and gets seven more calendar days.
+- Example of incorrect handling: A student renews the same book a second time despite the one-renewal limit.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-004-A
+
+
+
+PAGE 08 OF 20  |  SECTION LR-004-B  |  CASEBOOK AND FAQ
+TOPIC: Renewals and eligibility
+OWNER: Circulation Desk
+REFERENCE: LR-004
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student renews an unreserved textbook once and gets seven more calendar days. A responsible assistant should identify this as a request related to "Renewals and eligibility" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student renews the same book a second time despite the one-renewal limit. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Circulation Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about renewals and eligibility." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Circulation Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Unconfirmed renewals: verify the current record or ask for missing information instead of guessing.
+- Outdated due dates: distinguish a genuine recorded event from a report about that event.
+- Confusing reference items with circulating books: preserve the exact source and timestamps when resolving discrepancies.
+- Unrecorded returns: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. An eligible standard book may be renewed once for an additional 7 calendar days, provided no other user has placed a hold and no account restriction prevents it.
+
+Q2. Who is responsible?
+A2. Circulation Desk is the service owner. The student should keep loan id, hold status, renewal counter, new due date where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. A failed or unconfirmed renewal does not extend the due date. Some short-loan or course-reserve items are nonrenewable. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: open the loans page before the due date; then select the eligible book; then submit a renewal request; then confirm the new due date before relying on it. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-004-B
+
+
+
+PAGE 09 OF 20  |  SECTION LR-005-A  |  RULES AND PROCESS
+TOPIC: Reservations, holds and collection window
+OWNER: Circulation Desk
+REFERENCE: LR-005
+
+POLICY AT A GLANCE
+A student may place a hold on a checked-out standard book through the catalog. Once the book is ready, the borrower receives a collection notice and must collect it within 2 working days.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about reservations, holds and collection window. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Search the catalog. Record the result of this step before moving forward.
+  2. place the hold using the portal. Record the result of this step before moving forward.
+  3. wait for the ready notice. Record the result of this step before moving forward.
+  4. collect the book with student ID inside the window. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Circulation Desk. A complete and reviewable request should provide: Hold ID, queue position, ready notice, pickup deadline. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+A hold does not guarantee the return date of the current borrower; uncollected holds can be released to the next requester. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student collects a reserved book on the next working day after notification.
+- Example of incorrect handling: A student assumes a hold forces the current borrower to return their book immediately.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-005-A
+
+
+
+PAGE 10 OF 20  |  SECTION LR-005-B  |  CASEBOOK AND FAQ
+TOPIC: Reservations, holds and collection window
+OWNER: Circulation Desk
+REFERENCE: LR-005
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student collects a reserved book on the next working day after notification. A responsible assistant should identify this as a request related to "Reservations, holds and collection window" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student assumes a hold forces the current borrower to return their book immediately. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Circulation Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about reservations, holds and collection window." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Circulation Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Outdated due dates: verify the current record or ask for missing information instead of guessing.
+- Confusing reference items with circulating books: distinguish a genuine recorded event from a report about that event.
+- Unrecorded returns: preserve the exact source and timestamps when resolving discrepancies.
+- Unconfirmed renewals: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A student may place a hold on a checked-out standard book through the catalog. Once the book is ready, the borrower receives a collection notice and must collect it within 2 working days.
+
+Q2. Who is responsible?
+A2. Circulation Desk is the service owner. The student should keep hold id, queue position, ready notice, pickup deadline where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. A hold does not guarantee the return date of the current borrower; uncollected holds can be released to the next requester. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: search the catalog; then place the hold using the portal; then wait for the ready notice; then collect the book with student id inside the window. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-005-B
+
+
+
+PAGE 11 OF 20  |  SECTION LR-006-A  |  RULES AND PROCESS
+TOPIC: Lost and damaged items
+OWNER: Library Services
+REFERENCE: LR-006
+
+POLICY AT A GLANCE
+A lost circulating book is assessed at its recorded replacement cost plus a PKR 200 handling charge. Repairable damage is assessed at verified repair cost plus PKR 100 review charge; staff decide which category applies, without double-charging a replacement and repair for the same item.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about lost and damaged items. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Report the lost or damaged item. Record the result of this step before moving forward.
+  2. provide the item ID. Record the result of this step before moving forward.
+  3. await library assessment. Record the result of this step before moving forward.
+  4. pay only against an official university ledger notice. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Library Services. A complete and reviewable request should provide: Item ID, replacement record, inspection note, official charge. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Returning a book after a lost report requires staff reconciliation; disputes may be reviewed with return or repair evidence. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student reports water damage immediately and receives a documented repair assessment.
+- Example of incorrect handling: An AI chatbot calculates an arbitrary replacement cost without the catalog record.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-006-A
+
+
+
+PAGE 12 OF 20  |  SECTION LR-006-B  |  CASEBOOK AND FAQ
+TOPIC: Lost and damaged items
+OWNER: Library Services
+REFERENCE: LR-006
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student reports water damage immediately and receives a documented repair assessment. A responsible assistant should identify this as a request related to "Lost and damaged items" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+An AI chatbot calculates an arbitrary replacement cost without the catalog record. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Library Services). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about lost and damaged items." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Library Services needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Confusing reference items with circulating books: verify the current record or ask for missing information instead of guessing.
+- Unrecorded returns: distinguish a genuine recorded event from a report about that event.
+- Unconfirmed renewals: preserve the exact source and timestamps when resolving discrepancies.
+- Outdated due dates: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. A lost circulating book is assessed at its recorded replacement cost plus a PKR 200 handling charge. Repairable damage is assessed at verified repair cost plus PKR 100 review charge; staff decide which category applies, without double-charging a replacement and repair for the same item.
+
+Q2. Who is responsible?
+A2. Library Services is the service owner. The student should keep item id, replacement record, inspection note, official charge where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Returning a book after a lost report requires staff reconciliation; disputes may be reviewed with return or repair evidence. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: report the lost or damaged item; then provide the item id; then await library assessment; then pay only against an official university ledger notice. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-006-B
+
+
+
+PAGE 13 OF 20  |  SECTION LR-007-A  |  RULES AND PROCESS
+TOPIC: Silent study areas and shared etiquette
+OWNER: Library Services
+REFERENCE: LR-007
+
+POLICY AT A GLANCE
+Marked silent zones prohibit voice calls and group discussions. Group-study rooms may be used for discussion only in their designated area and according to room reservation rules.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about silent study areas and shared etiquette. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Read zone signage. Record the result of this step before moving forward.
+  2. silence device notifications. Record the result of this step before moving forward.
+  3. move group discussions to permitted rooms. Record the result of this step before moving forward.
+  4. report persistent disruptions respectfully. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Library Services. A complete and reviewable request should provide: Zone sign, incident date, room reservation if any. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Accessibility accommodations may require an alternative arrangement and should be handled confidentially with library staff. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A study group moves from a silent floor to a reservable collaboration room.
+- Example of incorrect handling: A student holds a speakerphone meeting inside a signed silent area.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-007-A
+
+
+
+PAGE 14 OF 20  |  SECTION LR-007-B  |  CASEBOOK AND FAQ
+TOPIC: Silent study areas and shared etiquette
+OWNER: Library Services
+REFERENCE: LR-007
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A study group moves from a silent floor to a reservable collaboration room. A responsible assistant should identify this as a request related to "Silent study areas and shared etiquette" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student holds a speakerphone meeting inside a signed silent area. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Library Services). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about silent study areas and shared etiquette." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Library Services needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Unrecorded returns: verify the current record or ask for missing information instead of guessing.
+- Unconfirmed renewals: distinguish a genuine recorded event from a report about that event.
+- Outdated due dates: preserve the exact source and timestamps when resolving discrepancies.
+- Confusing reference items with circulating books: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Marked silent zones prohibit voice calls and group discussions. Group-study rooms may be used for discussion only in their designated area and according to room reservation rules.
+
+Q2. Who is responsible?
+A2. Library Services is the service owner. The student should keep zone sign, incident date, room reservation if any where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Accessibility accommodations may require an alternative arrangement and should be handled confidentially with library staff. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: read zone signage; then silence device notifications; then move group discussions to permitted rooms; then report persistent disruptions respectfully. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-007-B
+
+
+
+PAGE 15 OF 20  |  SECTION LR-008-A  |  RULES AND PROCESS
+TOPIC: Library laptops and equipment loans
+OWNER: Library Equipment Desk
+REFERENCE: LR-008
+
+POLICY AT A GLANCE
+Library laptops, adapters and learning equipment are lent only when cataloged as available for the user. The standard equipment checkout is 4 hours and equipment must remain on campus unless its label explicitly permits otherwise.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about library laptops and equipment loans. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Present student ID. Record the result of this step before moving forward.
+  2. inspect the device before borrowing. Record the result of this step before moving forward.
+  3. accept the recorded return time. Record the result of this step before moving forward.
+  4. return it at the equipment desk and obtain confirmation. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Library Equipment Desk. A complete and reviewable request should provide: Equipment ID, condition check, checkout/return timestamps. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+Damage or loss assessments follow the equipment agreement and cannot be inferred from the ordinary book fine formula. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student borrows a library laptop for a two-hour lab and returns it before the four-hour limit.
+- Example of incorrect handling: A student takes a campus-only library laptop home overnight without permission.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-008-A
+
+
+
+PAGE 16 OF 20  |  SECTION LR-008-B  |  CASEBOOK AND FAQ
+TOPIC: Library laptops and equipment loans
+OWNER: Library Equipment Desk
+REFERENCE: LR-008
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student borrows a library laptop for a two-hour lab and returns it before the four-hour limit. A responsible assistant should identify this as a request related to "Library laptops and equipment loans" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student takes a campus-only library laptop home overnight without permission. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Library Equipment Desk). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about library laptops and equipment loans." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Library Equipment Desk needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Unconfirmed renewals: verify the current record or ask for missing information instead of guessing.
+- Outdated due dates: distinguish a genuine recorded event from a report about that event.
+- Confusing reference items with circulating books: preserve the exact source and timestamps when resolving discrepancies.
+- Unrecorded returns: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Library laptops, adapters and learning equipment are lent only when cataloged as available for the user. The standard equipment checkout is 4 hours and equipment must remain on campus unless its label explicitly permits otherwise.
+
+Q2. Who is responsible?
+A2. Library Equipment Desk is the service owner. The student should keep equipment id, condition check, checkout/return timestamps where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. Damage or loss assessments follow the equipment agreement and cannot be inferred from the ordinary book fine formula. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: present student id; then inspect the device before borrowing; then accept the recorded return time; then return it at the equipment desk and obtain confirmation. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-008-B
+
+
+
+PAGE 17 OF 20  |  SECTION LR-009-A  |  RULES AND PROCESS
+TOPIC: Digital collections and licensed access
+OWNER: Digital Library Team
+REFERENCE: LR-009
+
+POLICY AT A GLANCE
+Licensed research databases and e-books may be accessed only through authorized university credentials and within supplier license conditions. Automated bulk downloads and credential sharing are not allowed.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about digital collections and licensed access. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Use the library portal. Record the result of this step before moving forward.
+  2. sign in using an individual account. Record the result of this step before moving forward.
+  3. follow publisher access rules. Record the result of this step before moving forward.
+  4. report broken article links through library support. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Digital Library Team. A complete and reviewable request should provide: Resource title, access error, user account, license notice. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+A resource may be unavailable because the supplier license excludes particular content; a public web link is not proof of university entitlement. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A student opens an e-journal using the institution login and cites the article properly.
+- Example of incorrect handling: A student distributes a password or downloads an entire restricted database with a scraper.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-009-A
+
+
+
+PAGE 18 OF 20  |  SECTION LR-009-B  |  CASEBOOK AND FAQ
+TOPIC: Digital collections and licensed access
+OWNER: Digital Library Team
+REFERENCE: LR-009
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A student opens an e-journal using the institution login and cites the article properly. A responsible assistant should identify this as a request related to "Digital collections and licensed access" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student distributes a password or downloads an entire restricted database with a scraper. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Digital Library Team). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about digital collections and licensed access." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Digital Library Team needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Outdated due dates: verify the current record or ask for missing information instead of guessing.
+- Confusing reference items with circulating books: distinguish a genuine recorded event from a report about that event.
+- Unrecorded returns: preserve the exact source and timestamps when resolving discrepancies.
+- Unconfirmed renewals: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Licensed research databases and e-books may be accessed only through authorized university credentials and within supplier license conditions. Automated bulk downloads and credential sharing are not allowed.
+
+Q2. Who is responsible?
+A2. Digital Library Team is the service owner. The student should keep resource title, access error, user account, license notice where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. A resource may be unavailable because the supplier license excludes particular content; a public web link is not proof of university entitlement. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: use the library portal; then sign in using an individual account; then follow publisher access rules; then report broken article links through library support. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-009-B
+
+
+
+PAGE 19 OF 20  |  SECTION LR-010-A  |  RULES AND PROCESS
+TOPIC: Library service issues and clearance
+OWNER: Library Services
+REFERENCE: LR-010
+
+POLICY AT A GLANCE
+Questions about missing returns, incorrect fines and account holds go to the circulation desk. Graduation library clearance requires all checked-out items returned and confirmed outstanding charges resolved.
+
+WHEN THIS SECTION APPLIES
+Use this section when a student, staff member, or authorized service channel asks about library service issues and clearance. It explains the expected action, acceptable evidence, and boundaries of decision-making rather than making a personal decision for a named user. Circulation records, item category labels, and official library notices determine whether a loan, return, fine, or access request is valid. A chatbot may explain these rules but does not itself change the catalog or borrower ledger.
+
+STEP-BY-STEP PROCESS
+  1. Inspect the borrower ledger. Record the result of this step before moving forward.
+  2. collect return receipts. Record the result of this step before moving forward.
+  3. raise a library support ticket for discrepancies. Record the result of this step before moving forward.
+  4. recheck clearance status once the record is corrected. Record the result of this step before moving forward.
+
+DOCUMENTS AND RECORDS TO CHECK
+The responsible office is Library Services. A complete and reviewable request should provide: Borrower ID, loan/fine records, clearance timestamp. A staff member or permitted software service should compare those details with the current authoritative record rather than rely on a memory of a previous conversation. If a key identifier or date is missing, ask a specific clarification question; do not invent a value to fill the gap. Save the final decision or confirmed state where the requester can retrieve it later.
+
+EXCEPTIONS AND LIMITATIONS
+A pending dispute does not itself mark an account clear; clearance updates require authorized library action. Any exception needs a traceable decision from the appropriate office. An assistant may explain the usual rule, help gather the details, and describe the next step, but it must not present an unrecorded exception as approved. If two documents appear inconsistent, staff should check the most specific applicable instruction and its publication date before changing a record.
+
+ILLUSTRATIVE OUTCOMES
+- Example of correct handling: A graduating student returns the last borrowed book and obtains a clear library status.
+- Example of incorrect handling: A student asks the AI assistant to delete a hold without a staff decision.
+The acceptable case works because the student follows the defined process or gets a recorded outcome. The unacceptable case should lead to a clear explanation of what is missing, not a fabricated success message.
+
+RELATED SERVICE GUIDANCE
+Library rules should be used to answer general questions. For a particular borrower, book, due date or fine, fetch the authorized circulation record rather than guessing from general policy or another student’s history. A query that only asks for the general rule does not itself authorize a record modification. Good support answers state the rule, the next action, and which office or record will confirm the result. Never reveal another user’s personal data during an explanation.
+
+END OF SECTION LR-010-A
+
+
+
+PAGE 20 OF 20  |  SECTION LR-010-B  |  CASEBOOK AND FAQ
+TOPIC: Library service issues and clearance
+OWNER: Library Services
+REFERENCE: LR-010
+
+PRACTICAL CASE 1 — REQUEST WITH SUFFICIENT INFORMATION
+A graduating student returns the last borrowed book and obtains a clear library status. A responsible assistant should identify this as a request related to "Library service issues and clearance" and explain the relevant requirement in plain language. Before any action that updates a record, confirm the right person is involved, required evidence is present, and the action is permitted. A successful outcome should cite the authoritative source or record rather than simply describe what ought to happen. If the question is informational, give the rule without generating an unnecessary service ticket.
+
+PRACTICAL CASE 2 — REQUEST THAT MUST NOT BE AUTOMATICALLY APPROVED
+A student asks the AI assistant to delete a hold without a staff decision. This request should not be treated as successful merely because the user asked confidently or the model produced a helpful-sounding answer. State which policy or validation prevents immediate completion. Explain how the requester can use the proper procedure, including the relevant owner (Library Services). Do not guess missing dates, identifiers or authorizations. When dealing with protected data, avoid disclosing personal information that is unnecessary to answer the question.
+
+PRACTICAL CASE 3 — INCOMPLETE OR AMBIGUOUS REQUEST
+Suppose a student writes only, "Please fix my issue about library service issues and clearance." The sentence does not include the details needed to determine a specific case. A good response asks for the most useful missing fact, such as an identifier, service location, date, affected course, or booking slot appropriate to this topic. The assistant should distinguish a policy explanation from an actual data-changing request. It may explain what Library Services needs, but should not fabricate the student’s submission, recorded approval or final status.
+
+COMMON FAILURE MODES TO CHECK
+- Confusing reference items with circulating books: verify the current record or ask for missing information instead of guessing.
+- Unrecorded returns: distinguish a genuine recorded event from a report about that event.
+- Unconfirmed renewals: preserve the exact source and timestamps when resolving discrepancies.
+- Outdated due dates: explain the authorized next step rather than overriding a restriction.
+
+FREQUENTLY ASKED QUESTIONS
+Q1. What does this section require?
+A1. Questions about missing returns, incorrect fines and account holds go to the circulation desk. Graduation library clearance requires all checked-out items returned and confirmed outstanding charges resolved.
+
+Q2. Who is responsible?
+A2. Library Services is the service owner. The student should keep borrower id, loan/fine records, clearance timestamp where available so the decision can be reviewed.
+
+Q3. Is there an exception?
+A3. A pending dispute does not itself mark an account clear; clearance updates require authorized library action. The requester needs a genuine authorized decision before relying on any exception.
+
+Q4. What should I do next?
+A4. Begin with this practical sequence: inspect the borrower ledger; then collect return receipts; then raise a library support ticket for discrepancies; then recheck clearance status once the record is corrected. Confirm that the resulting state is visible in the official system before describing the action as complete.
+
+FOUR CHECKS FOR A COMPLETE ANSWER
+1. Was the user’s question about a general rule or about their specific record? Those tasks need different evidence.
+2. Did the answer describe the concrete rule and any relevant exception without broadening it beyond this topic?
+3. If the answer claimed that an operation happened, is there a confirmed reference or state change in the appropriate system?
+4. Could the user misunderstand an estimate, provisional review or pending request as guaranteed approval? If so, state the uncertainty explicitly.
+
+RELATED QUESTIONS A STUDENT MIGHT ASK
+- Is the relevant item or account eligible?
+- What confirmation should the borrower retain?
+- What happens if the catalogue and a personal statement conflict?
+- Can the assistant waive a library restriction itself?
+
+END OF SECTION LR-010-B

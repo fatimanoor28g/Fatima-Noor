@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student CRUD System</title>
+
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 30px;
+        }
+
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+
+        h1 {
+            text-align: center;
+        }
+
+
+        .intro {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+
+        .api-box {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+
+        .api-box h2 {
+            margin-top: 0;
+        }
+
+
+        .endpoint {
+            background-color: #eeeeee;
+            padding: 10px;
+
+            margin-top: 10px;
+            margin-bottom: 15px;
+
+            font-family: monospace;
+        }
+
+
+        input {
+            padding: 10px;
+            margin: 5px;
+
+            width: 220px;
+        }
+
+
+        button {
+            padding: 10px 18px;
+            margin: 5px;
+
+            border: none;
+            border-radius: 5px;
+
+            background-color: #222;
+            color: white;
+
+            cursor: pointer;
+        }
+
+
+        button:hover {
+            background-color: #444;
+        }
+
+
+        #result {
+            background-color: #222;
+            color: white;
+
+            padding: 20px;
+
+            min-height: 120px;
+
+            border-radius: 6px;
+
+            white-space: pre-wrap;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <h1>Student CRUD System</h1>
+
+
+    <p class="intro">
+
+        HTML Frontend → Flask API → SQLite Database
+
+    </p>
+
+
+
+    <!-- ===================================================== -->
+    <!-- API BLOCK 1                                           -->
+    <!-- TEST BACKEND API                                      -->
+    <!-- GET /test                                             -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+        <h2>1. Test Backend</h2>
+
+
+        <div class="endpoint">
+
+            API: GET /test
+
+        </div>
+
+
+        <p>
+
+            This button checks whether the Flask backend is running.
+
+        </p>
+
+
+        <button onclick="testBackend()">
+
+            Test Backend
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- API BLOCK 2                                           -->
+    <!-- CREATE STUDENT API                                    -->
+    <!-- POST /students                                        -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+
+        <h2>2. Create Student</h2>
+
+
+        <div class="endpoint">
+
+            API: POST /students
+
+        </div>
+
+
+        <input
+            type="text"
+            id="createName"
+            placeholder="Enter Student Name"
+        >
+
+
+        <input
+            type="email"
+            id="createEmail"
+            placeholder="Enter Student Email"
+        >
+
+
+        <br>
+
+
+        <button onclick="createStudent()">
+
+            Create Student
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- API BLOCK 3                                           -->
+    <!-- GET ALL STUDENTS API                                  -->
+    <!-- GET /students                                         -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+
+        <h2>3. Get All Students</h2>
+
+
+        <div class="endpoint">
+
+            API: GET /students
+
+        </div>
+
+
+        <p>
+
+            This API gets all students from the database.
+
+        </p>
+
+
+        <button onclick="getAllStudents()">
+
+            Get All Students
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- API BLOCK 4                                           -->
+    <!-- GET ONE STUDENT API                                   -->
+    <!-- GET /students/id                                      -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+
+        <h2>4. Get One Student</h2>
+
+
+        <div class="endpoint">
+
+            API: GET /students/&lt;id&gt;
+
+        </div>
+
+
+        <input
+            type="number"
+            id="getId"
+            placeholder="Enter Student ID"
+        >
+
+
+        <button onclick="getOneStudent()">
+
+            Get Student
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- API BLOCK 5                                           -->
+    <!-- UPDATE STUDENT API                                    -->
+    <!-- PUT /students/id                                      -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+
+        <h2>5. Update Student</h2>
+
+
+        <div class="endpoint">
+
+            API: PUT /students/&lt;id&gt;
+
+        </div>
+
+
+        <input
+            type="number"
+            id="updateId"
+            placeholder="Student ID"
+        >
+
+
+        <input
+            type="text"
+            id="updateName"
+            placeholder="New Name"
+        >
+
+
+        <input
+            type="email"
+            id="updateEmail"
+            placeholder="New Email"
+        >
+
+
+        <br>
+
+
+        <button onclick="updateStudent()">
+
+            Update Student
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- API BLOCK 6                                           -->
+    <!-- DELETE STUDENT API                                    -->
+    <!-- DELETE /students/id                                   -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+
+        <h2>6. Delete Student</h2>
+
+
+        <div class="endpoint">
+
+            API: DELETE /students/&lt;id&gt;
+
+        </div>
+
+
+        <input
+            type="number"
+            id="deleteId"
+            placeholder="Enter Student ID"
+        >
+
+
+        <button onclick="deleteStudent()">
+
+            Delete Student
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- BACKEND RESPONSE BLOCK                                -->
+    <!-- ===================================================== -->
+
+    <div class="api-box">
+
+
+        <h2>Backend Response</h2>
+
+
+        <p>
+
+            The JSON response returned by Flask will appear below.
+
+        </p>
+
+
+        <pre id="result">
+Click any API button to see the response.
+        </pre>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+/*
+=========================================================
+COMMON FUNCTION
+SHOW BACKEND RESPONSE
+=========================================================
+*/
+
+function showResult(data) {
+
+    document.getElementById("result").textContent =
+        JSON.stringify(data, null, 2);
+
+}
+
+
+
+
+
+/*
+=========================================================
+API 1
+TEST BACKEND
+
+Frontend:
+GET /test
+
+Backend:
+@app.get("/test")
+=========================================================
+*/
+
+async function testBackend() {
+
+
+    // FRONTEND CONNECTS TO BACKEND HERE
+
+    const response =
+        await fetch("/test");
+
+
+    const data =
+        await response.json();
+
+
+    showResult(data);
+
+}
+
+
+
+
+
+/*
+=========================================================
+API 2
+CREATE STUDENT
+
+Frontend:
+POST /students
+
+Backend:
+@app.post("/students")
+
+Payload Example:
+
+{
+    "name": "Ali",
+    "email": "ali@gmail.com"
+}
+
+=========================================================
+*/
+
+async function createStudent() {
+
+
+    // Get values from HTML inputs
+
+    const name =
+        document.getElementById("createName").value;
+
+
+    const email =
+        document.getElementById("createEmail").value;
+
+
+
+    // Create data object
+
+    const studentData = {
+
+        name: name,
+        email: email
+
+    };
+
+
+
+    // FRONTEND CONNECTS TO BACKEND HERE
+
+    const response = await fetch(
+
+        "/students",
+
+        {
+
+            method: "POST",
+
+
+            headers: {
+
+                "Content-Type": "application/json"
+
+            },
+
+
+            body: JSON.stringify(studentData)
+
+        }
+
+    );
+
+
+
+    const data =
+        await response.json();
+
+
+    showResult(data);
+
+}
+
+
+
+
+
+/*
+=========================================================
+API 3
+GET ALL STUDENTS
+
+Frontend:
+GET /students
+
+Backend:
+@app.get("/students")
+=========================================================
+*/
+
+async function getAllStudents() {
+
+
+    // FRONTEND CONNECTS TO BACKEND HERE
+
+    const response =
+        await fetch("/students");
+
+
+    const data =
+        await response.json();
+
+
+    showResult(data);
+
+}
+
+
+
+
+
+/*
+=========================================================
+API 4
+GET ONE STUDENT
+
+Frontend:
+GET /students/id
+
+Example:
+
+GET /students/1
+
+Backend:
+@app.get("/students/<int:student_id>")
+=========================================================
+*/
+
+async function getOneStudent() {
+
+
+    // Get ID from HTML input
+
+    const id =
+        document.getElementById("getId").value;
+
+
+
+    // FRONTEND CONNECTS TO BACKEND HERE
+
+    const response =
+        await fetch("/students/" + id);
+
+
+
+    const data =
+        await response.json();
+
+
+    showResult(data);
+
+}
+
+
+
+
+
+/*
+=========================================================
+API 5
+UPDATE STUDENT
+
+Frontend:
+PUT /students/id
+
+Example:
+
+PUT /students/1
+
+Payload:
+
+{
+    "name": "Ali Khan",
+    "email": "alikhan@gmail.com"
+}
+
+Backend:
+@app.put("/students/<int:student_id>")
+=========================================================
+*/
+
+async function updateStudent() {
+
+
+    // Get values from HTML inputs
+
+    const id =
+        document.getElementById("updateId").value;
+
+
+    const name =
+        document.getElementById("updateName").value;
+
+
+    const email =
+        document.getElementById("updateEmail").value;
+
+
+
+    // Create updated student data
+
+    const studentData = {
+
+        name: name,
+        email: email
+
+    };
+
+
+
+    // FRONTEND CONNECTS TO BACKEND HERE
+
+    const response = await fetch(
+
+        "/students/" + id,
+
+        {
+
+            method: "PUT",
+
+
+            headers: {
+
+                "Content-Type": "application/json"
+
+            },
+
+
+            body: JSON.stringify(studentData)
+
+        }
+
+    );
+
+
+
+    const data =
+        await response.json();
+
+
+    showResult(data);
+
+}
+
+
+
+
+
+/*
+=========================================================
+API 6
+DELETE STUDENT
+
+Frontend:
+DELETE /students/id
+
+Example:
+
+DELETE /students/1
+
+Backend:
+@app.delete("/students/<int:student_id>")
+=========================================================
+*/
+
+async function deleteStudent() {
+
+
+    // Get ID from HTML input
+
+    const id =
+        document.getElementById("deleteId").value;
+
+
+
+    // FRONTEND CONNECTS TO BACKEND HERE
+
+    const response = await fetch(
+
+        "/students/" + id,
+
+        {
+
+            method: "DELETE"
+
+        }
+
+    );
+
+
+
+    const data =
+        await response.json();
+
+
+    showResult(data);
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

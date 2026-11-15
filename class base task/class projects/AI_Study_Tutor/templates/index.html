@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Study Tutor</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">S</div>
+
+                <div>
+                    <h2>StudyMate</h2>
+                    <p>AI Study Tutor</p>
+                </div>
+            </div>
+
+            <button id="newChatBtn" class="new-chat-btn">
+                + New Chat
+            </button>
+
+            <div class="sidebar-info">
+                <h4>Your Learning Space</h4>
+                <p>Learn topics, practice MCQs and track your progress.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                Powered by LangChain & Groq
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h3>AI Study Tutor</h3>
+                    <p>Your personal learning assistant</p>
+                </div>
+
+                <div class="connection-status">
+                    <span id="statusDot"></span>
+                    <span id="connectionStatus">Connecting...</span>
+                </div>
+
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section id="chatMessages" class="chat-messages">
+
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>What would you like to learn today?</h1>
+
+                    <p>
+                        Ask questions, understand concepts
+                        or practice with quizzes.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion">
+                            Explain Python Decorators
+                        </button>
+
+                        <button class="suggestion">
+                            Teach me Python Loops
+                        </button>
+
+                        <button class="suggestion">
+                            Give me a Machine Learning quiz
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Input Area -->
+            <footer class="chat-footer">
+
+                <div class="input-container">
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Ask anything about your studies..."
+                        rows="1"
+                    ></textarea>
+
+                    <button id="sendBtn" disabled>
+                        Send
+                    </button>
+
+                </div>
+
+                <p class="footer-note">
+                    StudyMate can make mistakes. Verify important information.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

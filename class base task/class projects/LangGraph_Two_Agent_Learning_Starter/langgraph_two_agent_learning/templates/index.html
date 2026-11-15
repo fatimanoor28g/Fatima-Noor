@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Learning Assistant</title>
+  <style>
+    body {font-family:system-ui,sans-serif;max-width:770px;margin:30px auto;padding:20px;color:#182638;background:#f6f8fc}
+    main {background:white;padding:28px;border:1px solid #e4eaf3;border-radius:18px}
+    h1 {margin-top:0} input {width:74%;padding:12px;border:1px solid #bdc9dc;border-radius:8px}
+    button {padding:12px;border:0;background:#2365c9;color:white;border-radius:8px;cursor:pointer}
+    pre {white-space:pre-wrap;background:#f4f7fc;padding:15px;border-radius:10px;line-height:1.6}
+    .muted {color:#6b788a;font-size:13px}
+  </style>
+</head>
+<body><main>
+  <h1>AI Learning Assistant</h1>
+  <p class="muted">Agent 1 explains. Agent 2 creates and saves a quiz.</p>
+  <form id="form"><input id="question" placeholder="Explain CNN simply" required>
+  <button>Ask</button></form>
+  <p id="status" class="muted"></p>
+  <h3>Explanation</h3><pre id="explanation">No lesson yet.</pre>
+  <h3>Five MCQs</h3><pre id="quiz">No quiz yet.</pre>
+  <script>
+    const sessionId = sessionStorage.sessionId || crypto.randomUUID();
+    sessionStorage.sessionId = sessionId;
+    document.querySelector('#form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const message = document.querySelector('#question').value.trim();
+      document.querySelector('#status').textContent = 'Both agents are working...';
+      try {
+        const res = await fetch('/chat', {
+          method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({message, session_id: sessionId})
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || 'Request failed');
+        document.querySelector('#explanation').textContent = data.explanation;
+        document.querySelector('#quiz').textContent = data.quiz;
+        document.querySelector('#status').textContent = 'Completed.';
+      } catch (err) {
+        document.querySelector('#status').textContent = err.message;
+      }
+    });
+  </script>
+</main></body></html>

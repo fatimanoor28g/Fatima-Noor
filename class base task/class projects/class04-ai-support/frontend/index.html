@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaTech AI Support</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">N</div>
+                <div>
+                    <h2>NovaTech</h2>
+                    <p>AI Support Center</p>
+                </div>
+            </div>
+
+            <div class="connection-box">
+                <span id="statusDot" class="status-dot"></span>
+                <span id="connectionStatus">Connecting...</span>
+            </div>
+
+            <button id="newChatBtn" class="new-chat-btn">
+                + New Conversation
+            </button>
+
+            <div class="sidebar-section">
+                <h3>Knowledge Documents</h3>
+
+                <label for="fileInput" class="upload-label">
+                    + Upload TXT Document
+                </label>
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept=".txt"
+                    hidden
+                >
+
+                <p id="uploadStatus"></p>
+
+                <div id="documentList" class="document-list">
+                    Loading documents...
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <span>Powered by Groq + LangChain</span>
+            </div>
+
+        </aside>
+
+
+        <main class="chat-area">
+
+            <header class="chat-header">
+
+                <div>
+                    <h1>Customer Support Assistant</h1>
+                    <p>Ask questions about products, shipping and returns.</p>
+                </div>
+
+                <span class="online-label">
+                    AI Assistant
+                </span>
+
+            </header>
+
+
+            <section id="chatMessages" class="chat-messages">
+
+                <div class="welcome-message">
+
+                    <div class="welcome-icon">N</div>
+
+                    <h2>Welcome to NovaTech Support</h2>
+
+                    <p>
+                        How can I help you today?
+                        Ask about product information, warranty,
+                        shipping, returns or support tickets.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <div class="input-area">
+
+                <div class="input-wrapper">
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Type your question here..."
+                        autocomplete="off"
+                    >
+
+                    <button id="sendBtn">
+                        Send
+                    </button>
+
+                </div>
+
+                <p class="input-note">
+                    AI responses are based on available knowledge documents.
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="/script.js"></script>
+
+</body>
+
+</html>

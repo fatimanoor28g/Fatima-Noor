@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Study Tutor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>AI Study Tutor</h1>
+                <p>Your Personal Learning Assistant</p>
+            </div>
+
+            <button id="resetBtn">New Chat</button>
+        </header>
+
+        <main id="chatBox">
+
+            <div class="message assistant">
+                Hello! Welcome to AI Study Tutor.
+                What would you like to learn today?
+            </div>
+
+        </main>
+
+        <div id="status"></div>
+
+        <form id="chatForm">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Ask something..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="sendBtn">
+                Send
+            </button>
+
+        </form>
+
+        <footer>
+            Powered by LangChain + Groq + Flask
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

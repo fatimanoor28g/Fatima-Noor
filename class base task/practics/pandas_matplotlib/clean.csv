@@ -1,0 +1,9 @@
+Student,Age,City,Hours,Attendance,Score,Passed,Result,Passed_Num,Score_Percent
+'Ayesha',22,'Islamabad',5.0,95,91,'Yes',High,1,91
+'Bilal',22,'Islamabad',4.5,92,88,'Yes',High,1,88
+'Noor',21,'Karachi',4.0,88,84,'Yes',High,1,84
+'Sara',21,'Karachi',4.0,90,82,'Yes',High,1,82
+'Ahmed',20,'Lahore',3.5,85,76,'Yes',Normal,1,76
+'Hina',20,'Lahore',3.0,80,72,'Yes',Normal,1,72
+'Ali',20,'Lahore',2.0,70,58,'Yes',Normal,1,58
+'Usman',21,'Karachi',1.5,60,49,'No',Normal,0,49

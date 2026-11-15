@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Service Desk - Login</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h1>University Service Desk</h1>
+            <p>AI-Powered Student Support System</p>
+
+            <form id="loginForm">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="loginMessage"></p>
+
+            <p class="register-link">
+                Don't have an account?
+                <a href="#" id="showRegister">Register here</a>
+            </p>
+
+            <form id="registerForm" hidden>
+                <h2>Create Student Account</h2>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+
+                <label for="registerEmail">Email Address</label>
+                <input type="email" id="registerEmail" required>
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" required>
+
+                <button type="submit">Register</button>
+                <button type="button" id="backToLogin">Back to Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/js/student.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+
+the cat sits on the mat.
+the cat likes milk.
+the cat sees a dog.
+the dog sits on the mat.
+the dog likes food.
+a cat and a dog play.
+the cat runs in the garden.
+the dog runs in the garden.
+the cat sleeps on the mat.
+a dog sleeps near the cat.
+machine learning teaches computers to learn from data.
+a language model predicts the next token in a sequence.
+the model reads text and learns patterns from examples.
+training helps the model improve its predictions.
+attention helps the model use information from earlier tokens.
+a small model can demonstrate the basic learning process.
+the cat sits on the mat and the dog sits near the cat.

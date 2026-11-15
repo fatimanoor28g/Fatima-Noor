@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Files | Detective Workspace</title>
+
+    <link rel="stylesheet" href="/static/css/detective.css">
+</head>
+
+<body>
+
+<div class="workspace">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <div>
+                <h2>CASEFILES</h2>
+                <span>INVESTIGATION DESK</span>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="section-label">WORKSPACE</p>
+
+            <button class="new-chat-btn" id="newChatBtn">
+                <span>＋</span> New Investigation
+            </button>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="section-label">ACTIVE CASES</p>
+
+            <div id="caseList" class="case-list">
+                <button class="case-item active" data-case="CASE-LAPTOP">
+                    <span class="case-dot"></span>
+                    <span>
+                        <strong>Missing Laptop</strong>
+                        <small>CASE-LAPTOP</small>
+                    </span>
+                </button>
+
+                <button class="case-item" data-case="CASE-FOLDER">
+                    <span class="case-dot"></span>
+                    <span>
+                        <strong>Missing Blue Folder</strong>
+                        <small>CASE-FOLDER</small>
+                    </span>
+                </button>
+
+                <button class="case-item" data-case="CASE-TXN">
+                    <span class="case-dot"></span>
+                    <span>
+                        <strong>Unexplained Transaction</strong>
+                        <small>CASE-TXN</small>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <div class="sidebar-section history-section">
+            <p class="section-label">RECENT INVESTIGATIONS</p>
+            <div id="chatHistory" class="chat-history">
+                <p class="empty-history">Your investigations will appear here.</p>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            FICTIONAL TRAINING ENVIRONMENT
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">INVESTIGATION WORKSPACE</p>
+                <h1 id="currentCaseTitle">Missing Laptop</h1>
+            </div>
+
+            <div class="case-status">
+                <span class="status-dot"></span>
+                CASE ACTIVE
+            </div>
+        </header>
+
+
+        <!-- CASE INFORMATION -->
+        <section class="case-overview">
+            <div>
+                <span class="info-label">CASE REFERENCE</span>
+                <strong id="currentCaseId">CASE-LAPTOP</strong>
+            </div>
+
+            <div>
+                <span class="info-label">ASSIGNED AGENTS</span>
+                <strong>Evidence Analyst · Investigation Assistant</strong>
+            </div>
+        </section>
+
+
+        <!-- CHAT AREA -->
+        <section class="chat-panel">
+
+            <div class="chat-heading">
+                <div>
+                    <span class="eyebrow">CASE CONVERSATION</span>
+                    <h2>Investigation Chat</h2>
+                </div>
+
+                <span id="connectionStatus" class="connection-status">
+                    Connecting...
+                </span>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="welcome-message">
+                    <div class="welcome-mark">C</div>
+                    <h2>Welcome to Casefiles.</h2>
+                    <p>
+                        Review available evidence, examine case details,
+                        and organize your investigation.
+                    </p>
+                </div>
+
+            </div>
+
+            <div id="agentStatus" class="agent-status">
+                Ready for investigation
+            </div>
+
+            <form id="chatForm" class="chat-input-area">
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Ask something about this case..."
+                    rows="1"
+                    required
+                ></textarea>
+
+                <button type="submit" id="sendBtn">
+                    Send
+                    <span>↗</span>
+                </button>
+
+            </form>
+
+            <p class="input-note">
+                AI-generated analysis · Verify information against available evidence
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RIGHT EVIDENCE PANEL -->
+    <aside class="evidence-panel">
+
+        <div class="evidence-heading">
+            <span class="eyebrow">CASE MATERIALS</span>
+            <h2>Evidence Files</h2>
+            <p>Manage fictional case documents.</p>
+        </div>
+
+        <form id="evidenceUploadForm" class="upload-box">
+
+            <div class="upload-icon">↑</div>
+
+            <h3>Upload Evidence</h3>
+            <p>Choose a TXT document for this case.</p>
+
+            <input
+                type="file"
+                id="evidenceFile"
+                accept=".txt"
+                required
+            >
+
+            <button type="submit" id="uploadBtn">
+                Upload Document
+            </button>
+
+        </form>
+
+        <div class="evidence-list-section">
+            <p class="section-label">AVAILABLE DOCUMENTS</p>
+
+            <div id="evidenceList" class="evidence-list">
+                <p class="empty-evidence">
+                    No evidence loaded yet.
+                </p>
+            </div>
+        </div>
+
+        <div class="evidence-footer">
+            <span>CASEFILES</span>
+            <small>PRIVATE TRAINING WORKSPACE</small>
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="/static/js/detective.js"></script>
+
+</body>
+</html>

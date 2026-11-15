@@ -1,0 +1,93 @@
+
+import numpy as np
+
+# Step 1: RNN hidden state function
+def rnn_step(x, h_previous, Wx, Wh, b):
+    input_part = Wx @ x
+    memory_part = Wh @ h_previous
+
+    h = np.tanh(input_part + memory_part + b)
+
+    return h
+
+
+# Step 2: Output layer function
+def output_layer(h, Wy, by):
+    z = Wy @ h + by
+    return z
+
+
+# Step 3: Softmax function
+def softmax(z):
+    exp_scores = np.exp(z - np.max(z))
+    probabilities = exp_scores / np.sum(exp_scores)
+
+    return probabilities
+
+
+# Step 4: Prediction function
+def predict_next_word(x1, x2):
+
+    vocabulary = [
+        "I", "love", "AI", "and",
+        "learning", "is", "useful"
+    ]
+
+    Wx = np.array([
+        [0.5, 0.2],
+        [0.1, 0.4]
+    ])
+
+    Wh = np.array([
+        [0.3, 0.1],
+        [0.2, 0.2]
+    ])
+
+    b = np.zeros((2, 1))
+
+    Wy = np.array([
+        [0.1, 0.1],
+        [0.2, 0.1],
+        [1.0, 1.2],
+        [0.3, 0.2],
+        [0.5, 0.4],
+        [0.1, 0.3],
+        [0.4, 0.5]
+    ])
+
+    by = np.zeros((7, 1))
+
+    # Initial memory
+    h0 = np.zeros((2, 1))
+
+    # Read first word: I
+    h1 = rnn_step(x1, h0, Wx, Wh, b)
+    print("h1:", h1.flatten())
+
+    # Read second word: love
+    h2 = rnn_step(x2, h1, Wx, Wh, b)
+    print("h2:", h2.flatten())
+
+    # Calculate output scores
+    z = output_layer(h2, Wy, by)
+    print("Raw scores:", z.flatten())
+
+    # Calculate probabilities
+    probabilities = softmax(z)
+
+    print("\nSoftmax probabilities:")
+    for word, prob in zip(vocabulary, probabilities.flatten()):
+        print(f"{word}: {prob * 100:.2f}%")
+
+    # Predict next word
+    index = np.argmax(probabilities)
+    print("\nPredicted next word:", vocabulary[index])
+
+
+# Input embeddings
+x1 = np.array([[1.0], [0.0]])  # I
+x2 = np.array([[0.0], [1.0]])  # love
+
+# Run the function
+if __name__ == "__main__":
+    predict_next_word(x1, x2)

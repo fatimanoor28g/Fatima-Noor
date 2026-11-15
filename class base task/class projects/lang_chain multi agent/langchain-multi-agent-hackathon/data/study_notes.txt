@@ -1,0 +1,53 @@
+
+TOPIC: Linear Algebra
+
+Linear algebra is a branch of mathematics that studies vectors, matrices, and linear transformations.
+
+A vector is an ordered list of numbers.
+Example: v = [2, 3]
+
+A matrix is a rectangular arrangement of numbers.
+Example:
+A = [[1, 2],
+     [3, 4]]
+
+Matrix addition is performed by adding corresponding elements.
+Matrix multiplication uses rows and columns.
+
+TOPIC: Probability
+
+Probability measures how likely an event is to occur.
+
+Formula:
+P(A) = Number of favorable outcomes / Total possible outcomes
+
+Probability lies between 0 and 1.
+
+Example:
+When a fair coin is tossed, probability of heads is 1/2.
+
+TOPIC: Calculus
+
+Calculus studies change and accumulation.
+
+A derivative measures the rate of change of a function.
+
+Example:
+If f(x) = x²
+Then f'(x) = 2x
+
+An integral represents accumulation and can calculate area under a curve.
+
+TOPIC: Python Basics
+
+Python is a high-level programming language.
+
+A variable stores data.
+Example: age = 20
+
+A function is a reusable block of code.
+
+A list stores multiple items.
+Example: numbers = [1, 2, 3]
+
+A loop repeats a block of code.
