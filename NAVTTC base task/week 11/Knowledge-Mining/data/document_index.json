@@ -1,0 +1,18 @@
+{
+    "doc1": {
+        "title": "Python for AI",
+        "content": "Python is a programming language used in artificial intelligence."
+    },
+    "doc2": {
+        "title": "Machine Learning",
+        "content": "Machine learning allows computers to learn patterns from data."
+    },
+    "doc3": {
+        "title": "Computer Vision",
+        "content": "Computer vision enables computers to understand images."
+    },
+    "doc4": {
+        "title": "Natural Language Processing",
+        "content": "NLP helps computers understand and process human language."
+    }
+}

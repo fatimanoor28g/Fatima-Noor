@@ -1,0 +1,27 @@
+[
+    {
+        "id": "doc1",
+        "title": "Python Programming",
+        "content": "Python is a programming language used in AI and software development."
+    },
+    {
+        "id": "doc2",
+        "title": "Machine Learning",
+        "content": "Machine learning uses data and algorithms to learn patterns."
+    },
+    {
+        "id": "doc3",
+        "title": "Natural Language Processing",
+        "content": "NLP helps computers understand and process human language."
+    },
+    {
+        "id": "doc4",
+        "title": "Azure AI",
+        "content": "Microsoft Azure provides cloud-based artificial intelligence services."
+    },
+    {
+        "id": "doc5",
+        "title": "Speech Recognition",
+        "content": "Speech recognition converts human speech into written text."
+    }
+]
